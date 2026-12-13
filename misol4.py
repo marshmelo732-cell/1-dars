@@ -1,0 +1,13 @@
+ism=input("Ismingizni kiriting: ")
+familiya=input("Familiyangizni kiriting: ")
+kasb=input("Kasbingizni kiriting: ")
+nomer=int(input("Telefon raqamingiz: "))
+
+print("="*30)
+katta=ism.upper()
+print(katta)
+katta1=familiya.upper()
+print(katta1)
+print(kasb)
+print(nomer)
+print("="*30)
